@@ -72,6 +72,60 @@ export const AboutPage: React.FC = () => {
       {/* Section 1: About & Mission */}
       {activeSection === 'about' && (
         <div className="space-y-8 animate-in fade-in">
+
+          {/* Project Creators */}
+          <section className="bg-white p-6 sm:p-8 rounded-3xl border border-slate-200 shadow-sm space-y-6">
+            <div className="text-center space-y-2">
+              <span className="text-[10px] font-bold text-emerald-700 uppercase tracking-widest">
+                The People Behind the Project
+              </span>
+              <h2 className="text-2xl font-extrabold text-[#143d35] font-manrope">
+                Meet the Creators
+              </h2>
+              <p className="text-xs text-slate-500 max-w-md mx-auto leading-relaxed">
+                FixMyRAK was initiated and developed by two student creators with a shared vision for improving community infrastructure visibility in Ras Al Khaimah.
+              </p>
+            </div>
+
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
+              {/* Kevin */}
+              <div className="p-6 rounded-2xl bg-[#f6f7f3] border border-[#e4e9e1] text-center space-y-3">
+                <div className="w-16 h-16 mx-auto rounded-full bg-[#143d35] text-white flex items-center justify-center text-2xl font-black shadow-sm">
+                  K
+                </div>
+                <div>
+                  <h3 className="font-extrabold text-[#143d35] text-lg">
+                    Kevin Anton Akhil
+                  </h3>
+                  <span className="inline-block mt-2 px-3 py-1 rounded-full bg-emerald-100 text-emerald-800 text-[10px] font-bold">
+                    Lead Developer & Project Initiator
+                  </span>
+                </div>
+              </div>
+
+              {/* Ariz */}
+              <div className="p-6 rounded-2xl bg-[#f6f7f3] border border-[#e4e9e1] text-center space-y-3">
+                <div className="w-16 h-16 mx-auto rounded-full bg-[#143d35] text-white flex items-center justify-center text-2xl font-black shadow-sm">
+                  A
+                </div>
+                <div>
+                  <h3 className="font-extrabold text-[#143d35] text-lg">
+                    Ariz Shaikh
+                  </h3>
+                  <span className="inline-block mt-2 px-3 py-1 rounded-full bg-sky-100 text-sky-800 text-[10px] font-bold">
+                    Junior Developer & Tester
+                  </span>
+                </div>
+              </div>
+            </div>
+
+            <div className="pt-4 border-t border-slate-100 text-center">
+              <p className="text-[10px] text-slate-400 font-medium">
+                An independent student-developed project.
+              </p>
+            </div>
+          </section>
+
           {/* Transparency Highlight Banner */}
           <div className="p-5 rounded-3xl bg-amber-50 border border-amber-200/80 text-amber-950 text-xs leading-relaxed space-y-2">
             <div className="flex items-center gap-2 font-black text-amber-900 text-sm">
@@ -88,6 +142,7 @@ export const AboutPage: React.FC = () => {
             </div>
           </div>
 
+          {/* Platform Features */}
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             <div className="bg-white p-6 rounded-3xl border border-slate-200 space-y-2">
               <div className="w-10 h-10 rounded-xl bg-emerald-100 text-emerald-700 flex items-center justify-center font-bold mb-3">
